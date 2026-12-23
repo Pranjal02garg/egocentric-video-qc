@@ -1,0 +1,8 @@
+clip_id,segment_id,problem,verb,noun,start_s,end_s,note
+c_40c6,s1,wrong_timing,take,cheese,0.71,2.31,given 'take cheese' 2.8-4.4 s; fits -2.1 s from the label
+c_47d0,s3,invented_action,close,sandwich,9.36,11.28,given 'close sandwich' 9.4-11.3 s; neither the object nor the action is seen
+c_4bf3,,labels_from_other_clip,,,,,7 of 8 labels do not match the video
+c_59ca,s2,wrong_noun,wash,sponge,2.24,4.2,given 'wash glass' 2.2-4.2 s; object looks like 'sponge'
+c_8dae,s7,wrong_verb,wash,knife,10.2,12.96,given 'cut knife' 10.2-13.0 s; looks like 'wash'
+c_8f82,s0,invented_action,insert,oil,0.0,5.72,given 'insert oil' 0.0-5.7 s; neither the object nor the action is seen
+c_bca5,s12,invented_action,pull,bin,19.44,23.96,given 'pull bin' 19.4-24.0 s; neither the object nor the action is seen

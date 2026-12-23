@@ -1,0 +1,81 @@
+clip_id,verdict,defects,note
+c_00ed,pass,,
+c_05a1,fail,no_task,no_task: no action in the clip
+c_0ddf,review,,a label could not be confirmed
+c_173e,pass,,
+c_19ec,fail,wrong_labels,labels_from_other_clip: 3 of 4 labels do not match the video
+c_1da7,fail,broken_file,broken_file: plays rotated (90 degrees)
+c_1fa6,pass,,
+c_20b6,fail,dropped_or_frozen_frames,dropped_or_frozen_frames: action jumps at 4.1 s
+c_2501,review,hands_not_visible,"hands_not_visible: no hands for 5.4 s from 10.9 s, 42% of clip"
+c_28ec,fail,dropped_or_frozen_frames,dropped_or_frozen_frames: 18 repeated frames at 25.6 s; dropped_or_frozen_frames: action jumps at 26.3 s
+c_2b9d,pass,,
+c_2c6e,review,motion_blur;hands_not_visible,"motion_blur: 1.8 s smeared in total; hands_not_visible: no hands for 4.8 s from 0.0 s, 30% of clip"
+c_381a,review,motion_blur;hands_not_visible,"motion_blur: 4.4 s smeared in total; hands_not_visible: no hands for 4.8 s from 15.6 s, 33% of clip"
+c_390c,fail,hands_not_visible;wrong_labels,"hands_not_visible: no hands for 11.6 s from 8.8 s, 56% of clip; labels_from_other_clip: 3 of 3 labels do not match the video"
+c_3da4,fail,motion_blur;hands_not_visible,"motion_blur: 6.2 s smeared in total; hands_not_visible: no hands for 5.4 s from 10.2 s, 31% of clip"
+c_3e29,pass,,
+c_43f8,pass,,
+c_4540,fail,wrong_labels,wrong_timing s7: given 'put lid' 11.0-11.6 s; fits -2.1 s from the label
+c_47e6,pass,,
+c_4848,review,hands_not_visible,"hands_not_visible: no hands for 7.5 s from 0.0 s, 35% of clip"
+c_48c5,pass,,
+c_4b73,fail,dropped_or_frozen_frames;hands_not_visible,"dropped_or_frozen_frames: 10 repeated frames at 2.0 s; dropped_or_frozen_frames: action jumps at 2.3 s; hands_not_visible: no hands for 4.0 s from 0.0 s, 19% of clip"
+c_5013,fail,dropped_or_frozen_frames,dropped_or_frozen_frames: action jumps at 2.2 s
+c_54cd,review,motion_blur,motion_blur: 2.1 s smeared in total
+c_5911,pass,,
+c_59ac,pass,,
+c_5d36,fail,wrong_labels,wrong_verb s5: given 'put container' 15.6-16.9 s; looks like 'wash'
+c_5fb5,review,dark,dark: dark for 12.6 s from 2.0 s
+c_62c4,fail,broken_file,broken_file: only 293 of 502 frames play
+c_6686,pass,,
+c_6c58,review,dark,dark: dark for 1.5 s from 9.3 s
+c_6d21,review,motion_blur,motion_blur: 1.8 s smeared in total
+c_74c4,pass,,
+c_7857,pass,,
+c_7e09,review,hands_not_visible,"hands_not_visible: no hands for 6.8 s from 11.6 s, 38% of clip"
+c_86b3,fail,wrong_labels,invented_action s5: given 'insert board:chopping' 6.3-8.2 s; neither the object nor the action is seen
+c_8831,pass,,
+c_887e,pass,,
+c_8b39,review,,a label could not be confirmed
+c_8f40,fail,wrong_labels,labels_from_other_clip: 3 of 4 labels do not match the video
+c_982d,fail,dropped_or_frozen_frames,dropped_or_frozen_frames: action jumps at 10.2 s
+c_99e1,pass,,
+c_9b49,pass,,
+c_9cb3,review,motion_blur,motion_blur: 1.3 s smeared in total
+c_9dca,pass,,
+c_a0a1,review,,a label could not be confirmed
+c_a344,fail,motion_blur,motion_blur: 2.4 s smeared in total
+c_a3f7,review,hands_not_visible,"hands_not_visible: no hands for 4.1 s from 10.2 s, 24% of clip"
+c_a560,pass,,
+c_a675,fail,wrong_labels,wrong_verb s7: given 'break meat' 11.0-12.2 s; looks like 'move'; invented_action s13: given 'take liquid:washing' 23.8-24.5 s; neither the object nor the action is seen
+c_a8f0,pass,,
+c_ad1c,review,hands_not_visible,"hands_not_visible: no hands for 5.4 s from 10.9 s, 38% of clip"
+c_b25c,review,motion_blur;hands_not_visible,"motion_blur: 3.8 s smeared in total; hands_not_visible: no hands for 4.1 s from 10.2 s, 34% of clip"
+c_b440,fail,wrong_labels,wrong_verb s9: given 'take butter' 19.0-20.1 s; looks like 'cut'
+c_b638,pass,,
+c_b721,fail,hands_not_visible;sparse_activity,"hands_not_visible: no hands for 5.4 s from 0.7 s, 70% of clip; sparse_activity: actions fill 31% of the clip"
+c_bbb6,review,motion_blur,motion_blur: 2.8 s smeared in total
+c_be46,review,,a label could not be confirmed
+c_be6c,fail,hands_not_visible,"hands_not_visible: no hands for 6.1 s from 2.0 s, 60% of clip"
+c_c067,pass,,
+c_c390,fail,hands_not_visible,"hands_not_visible: no hands for 13.6 s from 9.5 s, 62% of clip"
+c_c6d3,fail,wrong_labels,labels_from_other_clip: 12 of 14 labels do not match the video
+c_cd26,review,hands_not_visible,"hands_not_visible: no hands for 7.5 s from 1.4 s, 40% of clip"
+c_cd6b,fail,wrong_labels,wrong_verb s0: given 'break chicken' 0.0-2.0 s; looks like 'put'
+c_cde9,pass,,
+c_d5d9,fail,hands_not_visible,"hands_not_visible: no hands for 8.2 s from 10.2 s, 34% of clip"
+c_dba3,pass,,
+c_ddb2,pass,,
+c_e336,pass,,
+c_e4fa,pass,,
+c_e502,pass,,
+c_e5d9,fail,dropped_or_frozen_frames;wrong_labels,dropped_or_frozen_frames: 18 repeated frames at 13.2 s; labels_from_other_clip: 10 of 11 labels do not match the video
+c_e691,pass,,
+c_e87d,fail,motion_blur;hands_not_visible,"motion_blur: 3.2 s smeared in total; hands_not_visible: no hands for 4.7 s from 7.3 s, 23% of clip"
+c_ef09,fail,hands_not_visible;wrong_labels,"hands_not_visible: no hands for 8.2 s from 9.5 s, 59% of clip; invented_action s2: given 'pour pan' 12.2-14.0 s; neither the object nor the action is seen"
+c_f61b,review,,a label could not be confirmed
+c_f66c,pass,,
+c_f7f9,fail,motion_blur;hands_not_visible;wrong_labels,"motion_blur: 3.8 s smeared in total; hands_not_visible: no hands for 6.8 s from 8.8 s, 36% of clip; wrong_noun s11: given 'close cupboard' 16.1-17.8 s; object looks like 'top'"
+c_f9a4,fail,hands_not_visible;wrong_labels,"hands_not_visible: no hands for 11.6 s from 12.9 s, 47% of clip; wrong_noun s3: given 'put board:chopping' 9.8-11.5 s; object looks like 'lid'"
+c_ff49,fail,motion_blur;hands_not_visible,"motion_blur: 4.0 s smeared in total; hands_not_visible: no hands for 5.4 s from 10.2 s, 29% of clip"

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+cache/
+data/
+*.mp4
+.DS_Store

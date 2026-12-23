@@ -1,0 +1,16 @@
+clip_id,segment_id,problem,verb,noun,start_s,end_s,note
+c_19ec,,labels_from_other_clip,,,,,3 of 4 labels do not match the video
+c_390c,,labels_from_other_clip,,,,,3 of 3 labels do not match the video
+c_4540,s7,wrong_timing,put,lid,8.92,9.44,given 'put lid' 11.0-11.6 s; fits -2.1 s from the label
+c_5d36,s5,wrong_verb,wash,container,15.56,16.92,given 'put container' 15.6-16.9 s; looks like 'wash'
+c_86b3,s5,invented_action,insert,board:chopping,6.28,8.24,given 'insert board:chopping' 6.3-8.2 s; neither the object nor the action is seen
+c_8f40,,labels_from_other_clip,,,,,3 of 4 labels do not match the video
+c_a675,s7,wrong_verb,move,meat,11.04,12.2,given 'break meat' 11.0-12.2 s; looks like 'move'
+c_a675,s13,invented_action,take,liquid:washing,23.76,24.48,given 'take liquid:washing' 23.8-24.5 s; neither the object nor the action is seen
+c_b440,s9,wrong_verb,cut,butter,19.0,20.08,given 'take butter' 19.0-20.1 s; looks like 'cut'
+c_c6d3,,labels_from_other_clip,,,,,12 of 14 labels do not match the video
+c_cd6b,s0,wrong_verb,put,chicken,0.0,2.04,given 'break chicken' 0.0-2.0 s; looks like 'put'
+c_e5d9,,labels_from_other_clip,,,,,10 of 11 labels do not match the video
+c_ef09,s2,invented_action,pour,pan,12.2,13.96,given 'pour pan' 12.2-14.0 s; neither the object nor the action is seen
+c_f7f9,s11,wrong_noun,close,top,16.08,17.84,given 'close cupboard' 16.1-17.8 s; object looks like 'top'
+c_f9a4,s3,wrong_noun,put,lid,9.76,11.48,given 'put board:chopping' 9.8-11.5 s; object looks like 'lid'

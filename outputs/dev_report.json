@@ -1,0 +1,24 @@
+{
+ "clips": 40,
+ "agree": 33,
+ "cost": 13,
+ "bad_clips_passed": [],
+ "disagreements": {
+  "c_327e": "truth fail, ours review",
+  "c_383e": "truth review, ours fail",
+  "c_634d": "truth pass, ours review",
+  "c_6694": "truth pass, ours review",
+  "c_b9cd": "truth pass, ours review",
+  "c_bca5": "truth pass, ours fail",
+  "c_d23e": "truth pass, ours review"
+ },
+ "labels": {
+  "wrong_labels": 6,
+  "flags": 7,
+  "found": 5,
+  "precision": 0.71,
+  "recall": 0.83,
+  "f1": 0.77,
+  "kind": 0.83
+ }
+}
