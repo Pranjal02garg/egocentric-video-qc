@@ -120,5 +120,4 @@ than 5 times slower than real time. For 10,000 hours I would:
 - **Models:** Qwen3-VL-4B-Instruct (4-bit MLX build) and Grounding DINO tiny. I trained nothing, and did not look up the
   original EPIC-KITCHENS or VISOR annotations.
 - **Libraries:** OpenCV, NumPy, PyTorch, Transformers, MLX, mlx-vlm, Pillow and ffmpeg.
-- **AI assistant:** Claude Code, used for coding, experiments and drafting this write-up. It is a cloud service and saw
-  still frames and labels while debugging. The checker itself uses no paid model API.
+- **AI assistant:** Claude Code.
